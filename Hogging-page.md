@@ -7,7 +7,7 @@ The aim of this page is to let you follow your progress while hogging the sphere
 
 One again, the system will automatically calculate a bunch of stuff for you. The amount of material hogged per unit of time (hog/time), and the end sagita. It will also calculate (at the bottom) an estimation of the amount of time left hogging if using the last “grit” (it does it by averaging the hog/time of all the hogging work using that same grit). It gives you a “done %” and tells you how much there is to hog total, and how much is left to hog.
 
-![](https://raw.githubusercontent.com/Cyrille-de-Brebisson/CBScope/master/Resources/help/CBScope_help_files/image009.png)
+![](https://raw.githubusercontent.com/Cyrille-de-Brebisson/CBScope/master/Resources/help/CBScope_help_files/image013.png)
 
 Spherometer:
 ![](https://raw.githubusercontent.com/Cyrille-de-Brebisson/CBScope/master/Resources/help/CBScope_help_files/image011.png)
