@@ -14,6 +14,8 @@ By default, the data measured by the bar graph is the luminosity, but you can ch
 
 Press on “Ronchi” to change from a Foucault to a Ronchi type test. Enter your grading in slit per mm!!!!! and the defocalization that you are at and it will draw the Ronchigram that you should see! The code to calculate the Ronchigram was lifted from Mel Bartels’ website.
 
+One last feature on this buzy page is the image drop! Drop an image file in the window and the image will replace the camera and let you work on a still picture.
+
 ![](https://raw.githubusercontent.com/Cyrille-de-Brebisson/CBScope/master/Resources/help/CBScope_help_files/image021.png)
 
 ![](https://raw.githubusercontent.com/Cyrille-de-Brebisson/CBScope/master/Resources/help/CBScope_help_files/image023.png)
