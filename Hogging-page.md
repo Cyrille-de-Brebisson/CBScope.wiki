@@ -9,4 +9,5 @@ One again, the system will automatically calculate a bunch of stuff for you. The
 
 _![](https://raw.githubusercontent.com/Cyrille-de-Brebisson/CBScope/master/Resources/help/CBScope_help_files/image009.png)_
 
-_![](https://raw.githubusercontent.com/Cyrille-de-Brebisson/CBScope/master/Resources/help/CBScope_help_files/image011.png)_
+Spherometer:
+![](https://raw.githubusercontent.com/Cyrille-de-Brebisson/CBScope/master/Resources/help/CBScope_help_files/image011.png)
