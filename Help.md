@@ -8,7 +8,7 @@ On the top, you will see a drop down box that will let you choose any of the sco
  ![](https://raw.githubusercontent.com/Cyrille-de-Brebisson/CBScope/master/Resources/help/CBScope_help_files/image001.png)
 
 On the bottom you have a “page selector” that will let you navigate to the task that you are interested in.
-https://raw.githubusercontent.com/Cyrille-de-Brebisson/CBScope/master/Resources/help/CBScope_help_files/image003.png
+![](https://raw.githubusercontent.com/Cyrille-de-Brebisson/CBScope/master/Resources/help/CBScope_help_files/image003.png)
 
 “Scope” is where the generic data for your telescope will go.
 “EP” will let you list the eye pieces that you want to use with your telescope
