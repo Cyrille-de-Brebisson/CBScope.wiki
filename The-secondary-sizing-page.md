@@ -18,4 +18,4 @@ Here, you can see that my 20mm70° EP will work provide pretty much max illumina
 
 The illumination calculation function has been “lifted” from Mel Bartel’s website.
 
-_![](https://raw.githubusercontent.com/Cyrille-de-Brebisson/CBScope/master/Resources/help/CBScope_help_files/image007.png)_
+_![](https://raw.githubusercontent.com/Cyrille-de-Brebisson/CBScope/master/Resources/help/CBScope_help_files/image009.png)_
