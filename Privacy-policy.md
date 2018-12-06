@@ -1,0 +1,2 @@
+CBScope does not gather, nor transmit any type of personal data.
+CBScope however DOES access the webcam for the "life foucault/Ronchi" feature. None of the images are saved, not sent outside of your device.
