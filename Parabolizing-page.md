@@ -14,4 +14,4 @@ Note that the zones configuration are copied for each new measurement. This mean
 The screen shot bellow is NOT up to date. In the latest version, the zones will be indicated with, in parenthesis between the zones the ideal reading for said zone.
 
 The code that does the calculations has been “lifted” from Etienne de Foras “Foucault” program.
-![](https://raw.githubusercontent.com/Cyrille-de-Brebisson/CBScope/master/Resources/help/CBScope_help_files/image013.png)
+![](https://raw.githubusercontent.com/Cyrille-de-Brebisson/CBScope/master/Resources/help/CBScope_help_files/image015.png)
