@@ -16,6 +16,8 @@ The curves (color coded with the secondary sizes displayed on the top left) will
 
 Here, you can see that my 20mm70° EP will work provide pretty much max illumination if I use a 63mm secondary. A 50mm secondary would still however work but result in a much smaller fully illuminated field of view. Since I am more of a wide angle person, I will select to use a 63mm secondary. 
 
+You will also notice the straight lines starting from the ends of the EP fields. They represent the cone of incoming light that illuminate the edge of the EP. From the focal plan to the bottom of the focusser (using the focusser height provided in the Scope page). This allows you to size your focusser drawtube.
+
 The illumination calculation function has been “lifted” from Mel Bartel’s website.
 
 _![](https://raw.githubusercontent.com/Cyrille-de-Brebisson/CBScope/master/Resources/help/CBScope_help_files/image009.png)_
