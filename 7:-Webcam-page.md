@@ -3,7 +3,7 @@ In the first use of the page, you will select one of the camera connected to you
 
 Normally, it would not show “you”, but your mirror under Foucault! However, I do not have my setup… well setup at this point in time, so you get my face!
 
-Use drag and drop and mouse wheel or zoom to move the scope zones display. You can also use the up/down/right/left/+/- buttons on the right for fine control.
+2 “joysticks” are provided that allow you to move the mask and image around. Each stick has 3 controls. The main one, a 2 axis stick allows you to move the mirror mask or camera image. The vertical one is a zoom and the horizontal one a speed control for the 2 other sticks. Note that to “move the image around”, you need to zoom in. Else there is nothing to move!
 
 One area of the mirror will be “grayed” out. This is the area under measure. On the top left of the picture, you will see 2 bar graphs. One for the right and one for the left side of the “zone”. The top  of the bar graph represent dark pixels, the bottom light pixels. Here you can see that the left zone has a bunch or relatively light pixels while the right has 3 blocks of pixels. They are, respectively my hairs, my skin and the green area.
 
